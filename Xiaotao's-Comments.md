@@ -4,6 +4,8 @@
 
 >I don't have much to comments. you follow course instruction very well. 
 
+### starting review
+
 >I copy the assignment instruction here below for comparison.  
 >doesn't format perfectly for the wiki  
 >I think we should follow course review instruction for our review purpose  
@@ -50,7 +52,8 @@ the dataset with the filled-in missing values for this part.
 1. Create a new factor variable in the dataset with two levels -- "weekday" and "weekend" indicating whether a given date is a weekday or weekend day.
 
 >it is a lot of code to write for the plot
->i think it is good to see that things like this can be done in plain R without any package. 
+>i think it is a good to see that things like this can be done in plain R without any package. 
+
 
 2. Make a panel plot containing a time series plot (i.e. `type = "l"`) of the 5-minute interval (x-axis) and the average number of steps taken, averaged across all weekday days or weekend days (y-axis). The plot should look something like the following, which was created using **simulated data**:
 
