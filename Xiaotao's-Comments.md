@@ -1,5 +1,7 @@
 ## Xiaotao's Comments  
 
+> i don't have much to review as you follow course instruction very well  
+> i can't do anything better 
 ### starting review
 
 >I copy the assignment instruction here below for comparison.  
