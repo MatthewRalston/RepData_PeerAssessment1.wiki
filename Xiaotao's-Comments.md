@@ -10,24 +10,17 @@
 Show any code that is needed to  
 1. Load the data (i.e. `read.csv()`)  
 2. Process/transform the data (if necessary) into a format suitable for your analysis  
->it is very cool to translate intervals into real time  
+>I myself change bins to 10 so there is no holes in the histogram  
 
 ### What is mean total number of steps taken per day?  
 For this part of the assignment, you can ignore the missing values in the dataset.  
 1. Make a histogram of the total number of steps taken each day  
-> it is not the histogram the instruction is looking for,   
-> but the graph is rather informative for those days that missing data  
-
 2.Calculate and report the **mean** and **median** total number of steps taken per day  
-> i would use a non-scientific value here  
+> is complete.cases() necessary for this calculation?
 
 ### What is the average daily activity pattern?  
 1. Make a time series plot (i.e. `type = "l"`) of the 5-minute interval (x-axis) and the average number of steps taken, averaged across all days (y-axis)    
 2. Which 5-minute interval, on average across all the days in the dataset, contains the maximum number of steps?
-
-> the real time annotation and color looks great  
-> In you label, you are using the wrong interval number, interval 835 shouldn't be 8:35am  
-> it is also very interested to see a steps hike between 15:30 and 16:00, afternoon tea?  
 
 ### Imputing missing values
 
@@ -39,9 +32,8 @@ bias into some calculations or summaries of the data.
 
 2. Devise a strategy for filling in all of the missing values in the dataset. The strategy does not need to be sophisticated. For example, you could use the mean/median for that day, or the mean for that 5-minute interval, etc.
 
->it is definitely better approach to separate weekend and weekday  
->I would make a data frame/matrix instead of hash  
->with interval as row, weekend and weekday as column, much easier to debug and code
+>i think it is better to use something like (i in data$interval)
+>I think the instruction 
 
 3.Create a new dataset that is equal to the original dataset but with the missing data filled in.  
 4.Make a histogram of the total number of steps taken each day and Calculate and report the **mean** and **median** total number of steps taken per day. Do these values differ from the estimates from the first part of the assignment? What is the impact of imputing missing data on the estimates of the total daily number of steps?
