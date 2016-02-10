@@ -1,8 +1,4 @@
 ## Xiaotao's Comments  
-### Discussion point
-* days of missing data should count as 0 or NULL  
-
->I don't have much to comments. you follow course instruction very well. 
 
 ### starting review
 
