@@ -1,6 +1,6 @@
 ## Xiaotao's Comments  
 
-> i don't have much to review as you follow course instruction very well  
+> i don't have much to say as you follow course instruction very well  
 > i can't do anything better 
 
 ### starting review
