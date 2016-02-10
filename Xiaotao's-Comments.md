@@ -50,7 +50,7 @@ the dataset with the filled-in missing values for this part.
 
 1. Create a new factor variable in the dataset with two levels -- "weekday" and "weekend" indicating whether a given date is a weekday or weekend day.
 
->it is a lot of code to write for the plot
+>it is a lot of code to write for the plot  
 >i think it is a good to see that things like this can be done in plain R without any package. 
 
 
